@@ -1,0 +1,20 @@
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\bin\Debug\Bandung.exe.config
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\bin\Debug\Bandung.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\bin\Debug\Bandung.pdb
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.csproj.AssemblyReference.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.Form1.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.Properties.Resources.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.csproj.GenerateResource.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.csproj.CoreCompileInputs.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bandung\obj\Debug\Bandung.pdb
+D:\Form\Karcis\Bandung\bin\Debug\Bandung.exe.config
+D:\Form\Karcis\Bandung\bin\Debug\Bandung.exe
+D:\Form\Karcis\Bandung\bin\Debug\Bandung.pdb
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.csproj.AssemblyReference.cache
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.Form1.resources
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.Properties.Resources.resources
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.csproj.GenerateResource.cache
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.csproj.CoreCompileInputs.cache
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.exe
+D:\Form\Karcis\Bandung\obj\Debug\Bandung.pdb

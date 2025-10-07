@@ -1,0 +1,20 @@
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\bin\Debug\Tasikmalaya.exe.config
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\bin\Debug\Tasikmalaya.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\bin\Debug\Tasikmalaya.pdb
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.AssemblyReference.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.Form1.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.Properties.Resources.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.GenerateResource.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.CoreCompileInputs.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Tasikmalaya\obj\Debug\Tasikmalaya.pdb
+D:\Form\Karcis\Tasikmalaya\bin\Debug\Tasikmalaya.exe.config
+D:\Form\Karcis\Tasikmalaya\bin\Debug\Tasikmalaya.exe
+D:\Form\Karcis\Tasikmalaya\bin\Debug\Tasikmalaya.pdb
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.AssemblyReference.cache
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.Form1.resources
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.Properties.Resources.resources
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.GenerateResource.cache
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.csproj.CoreCompileInputs.cache
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.exe
+D:\Form\Karcis\Tasikmalaya\obj\Debug\Tasikmalaya.pdb

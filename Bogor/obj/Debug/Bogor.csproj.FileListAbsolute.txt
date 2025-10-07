@@ -1,0 +1,20 @@
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\bin\Debug\Bogor.exe.config
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\bin\Debug\Bogor.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\bin\Debug\Bogor.pdb
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.csproj.AssemblyReference.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.Form1.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.Properties.Resources.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.csproj.GenerateResource.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.csproj.CoreCompileInputs.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Bogor\obj\Debug\Bogor.pdb
+D:\Form\Karcis\Bogor\bin\Debug\Bogor.exe.config
+D:\Form\Karcis\Bogor\bin\Debug\Bogor.exe
+D:\Form\Karcis\Bogor\bin\Debug\Bogor.pdb
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.csproj.AssemblyReference.cache
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.Form1.resources
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.Properties.Resources.resources
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.csproj.GenerateResource.cache
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.csproj.CoreCompileInputs.cache
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.exe
+D:\Form\Karcis\Bogor\obj\Debug\Bogor.pdb

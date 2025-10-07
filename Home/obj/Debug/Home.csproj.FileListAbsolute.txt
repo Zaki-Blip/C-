@@ -1,0 +1,31 @@
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\bin\Debug\Home.exe.config
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\bin\Debug\Home.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\bin\Debug\Home.pdb
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.csproj.AssemblyReference.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.Form1.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.Properties.Resources.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.csproj.GenerateResource.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.csproj.CoreCompileInputs.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Home\obj\Debug\Home.pdb
+D:\Form\Karcis\Home\bin\Debug\Home.exe.config
+D:\Form\Karcis\Home\bin\Debug\Home.exe
+D:\Form\Karcis\Home\bin\Debug\Home.pdb
+D:\Form\Karcis\Home\obj\Debug\Home.csproj.AssemblyReference.cache
+D:\Form\Karcis\Home\obj\Debug\Home.Form1.resources
+D:\Form\Karcis\Home\obj\Debug\Home.Properties.Resources.resources
+D:\Form\Karcis\Home\obj\Debug\Home.csproj.GenerateResource.cache
+D:\Form\Karcis\Home\obj\Debug\Home.csproj.CoreCompileInputs.cache
+D:\Form\Karcis\Home\obj\Debug\Home.exe
+D:\Form\Karcis\Home\obj\Debug\Home.pdb
+D:\Faiz Flutter\Form\Karcis\Home\bin\Debug\Home.exe.config
+D:\Faiz Flutter\Form\Karcis\Home\bin\Debug\Home.exe
+D:\Faiz Flutter\Form\Karcis\Home\bin\Debug\Home.pdb
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.csproj.AssemblyReference.cache
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.exe.config
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.Form1.resources
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.Properties.Resources.resources
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.csproj.GenerateResource.cache
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.csproj.CoreCompileInputs.cache
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.exe
+D:\Faiz Flutter\Form\Karcis\Home\obj\Debug\Home.pdb

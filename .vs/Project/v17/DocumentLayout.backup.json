@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Form\\Karcis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE36583-5E18-480D-8543-287F7869513A}|Bandung\\Bandung.csproj|D:\\Form\\Karcis\\bandung\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE36583-5E18-480D-8543-287F7869513A}|Bandung\\Bandung.csproj|solutionrelative:bandung\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D18D564-975C-4AA6-AC8C-A2F15BBF2F7F}|Home\\Home.csproj|d:\\form\\karcis\\home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D18D564-975C-4AA6-AC8C-A2F15BBF2F7F}|Home\\Home.csproj|solutionrelative:home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE36583-5E18-480D-8543-287F7869513A}|Bandung\\Bandung.csproj|D:\\Form\\Karcis\\bandung\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDE36583-5E18-480D-8543-287F7869513A}|Bandung\\Bandung.csproj|solutionrelative:bandung\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D18D564-975C-4AA6-AC8C-A2F15BBF2F7F}|Home\\Home.csproj|D:\\Form\\Karcis\\home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D18D564-975C-4AA6-AC8C-A2F15BBF2F7F}|Home\\Home.csproj|solutionrelative:home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB626BD-6E41-43E2-B787-67DE8D10612B}|Bogor\\Bogor.csproj|D:\\Form\\Karcis\\bogor\\bin\\debug\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB626BD-6E41-43E2-B787-67DE8D10612B}|Bogor\\Bogor.csproj|solutionrelative:bogor\\bin\\debug\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3DC663-0AE7-4D05-B913-568DC207880C}|Tasikmalaya\\Tasikmalaya.csproj|D:\\Form\\Karcis\\tasikmalaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3DC663-0AE7-4D05-B913-568DC207880C}|Tasikmalaya\\Tasikmalaya.csproj|solutionrelative:tasikmalaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF20825B-7D69-46E7-9088-3436E83FD4BA}|Sukabumi\\Sukabumi.csproj|D:\\Form\\Karcis\\sukabumi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF20825B-7D69-46E7-9088-3436E83FD4BA}|Sukabumi\\Sukabumi.csproj|solutionrelative:sukabumi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7E3575-4B6C-47AC-9C36-67C1080DE67F}|Project\\Project.csproj|D:\\Form\\Karcis\\project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E7E3575-4B6C-47AC-9C36-67C1080DE67F}|Project\\Project.csproj|solutionrelative:project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E7E3575-4B6C-47AC-9C36-67C1080DE67F}|Project\\Project.csproj|D:\\Form\\Karcis\\project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E7E3575-4B6C-47AC-9C36-67C1080DE67F}|Project\\Project.csproj|solutionrelative:project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3DC663-0AE7-4D05-B913-568DC207880C}|Tasikmalaya\\Tasikmalaya.csproj|D:\\Form\\Karcis\\tasikmalaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC3DC663-0AE7-4D05-B913-568DC207880C}|Tasikmalaya\\Tasikmalaya.csproj|solutionrelative:tasikmalaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF20825B-7D69-46E7-9088-3436E83FD4BA}|Sukabumi\\Sukabumi.csproj|D:\\Form\\Karcis\\sukabumi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF20825B-7D69-46E7-9088-3436E83FD4BA}|Sukabumi\\Sukabumi.csproj|solutionrelative:sukabumi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB626BD-6E41-43E2-B787-67DE8D10612B}|Bogor\\Bogor.csproj|D:\\Form\\Karcis\\bogor\\bin\\debug\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAB626BD-6E41-43E2-B787-67DE8D10612B}|Bogor\\Bogor.csproj|solutionrelative:bogor\\bin\\debug\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Home\\Form1.cs",
+              "RelativeDocumentMoniker": "Home\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Home\\Form1.cs",
+              "RelativeToolTip": "Home\\Form1.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAEwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:56:17.247Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Bandung\\Form1.cs",
+              "RelativeDocumentMoniker": "Bandung\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Bandung\\Form1.cs [Design]",
+              "RelativeToolTip": "Bandung\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:56:38.261Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Home\\Form1.cs",
+              "RelativeDocumentMoniker": "Home\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Home\\Form1.cs [Design]",
+              "RelativeToolTip": "Home\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:56:11.392Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Bandung\\Form1.cs",
+              "RelativeDocumentMoniker": "Bandung\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Bandung\\Form1.cs",
+              "RelativeToolTip": "Bandung\\Form1.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAGUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:56:41.838Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Project\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Project\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:54:53.555Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Project\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Project\\Form1.cs",
+              "RelativeToolTip": "Project\\Form1.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAYwG4AAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:55:49.636Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Sukabumi\\Form1.cs",
+              "RelativeDocumentMoniker": "Sukabumi\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Sukabumi\\Form1.cs [Design]",
+              "RelativeToolTip": "Sukabumi\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:59:06.297Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Sukabumi\\Form1.cs",
+              "RelativeDocumentMoniker": "Sukabumi\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Sukabumi\\Form1.cs",
+              "RelativeToolTip": "Sukabumi\\Form1.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwF8AAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:59:17.878Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Tasikmalaya\\Form1.cs",
+              "RelativeDocumentMoniker": "Tasikmalaya\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Tasikmalaya\\Form1.cs [Design]",
+              "RelativeToolTip": "Tasikmalaya\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:59:30.545Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Tasikmalaya\\Form1.cs",
+              "RelativeDocumentMoniker": "Tasikmalaya\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Tasikmalaya\\Form1.cs",
+              "RelativeToolTip": "Tasikmalaya\\Form1.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAgwGAAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T00:59:36.704Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Bogor\\bin\\Debug\\Form1.cs",
+              "RelativeDocumentMoniker": "Bogor\\bin\\Debug\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Bogor\\bin\\Debug\\Form1.cs [Design]",
+              "RelativeToolTip": "Bogor\\bin\\Debug\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T01:00:01.433Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Form\\Karcis\\Bogor\\bin\\Debug\\Form1.cs",
+              "RelativeDocumentMoniker": "Bogor\\bin\\Debug\\Form1.cs",
+              "ToolTip": "D:\\Form\\Karcis\\Bogor\\bin\\Debug\\Form1.cs",
+              "RelativeToolTip": "Bogor\\bin\\Debug\\Form1.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwE8AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T01:00:05.673Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 17,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

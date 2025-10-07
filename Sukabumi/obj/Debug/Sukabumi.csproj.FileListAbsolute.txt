@@ -1,0 +1,20 @@
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\bin\Debug\Sukabumi.exe.config
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\bin\Debug\Sukabumi.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\bin\Debug\Sukabumi.pdb
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.csproj.AssemblyReference.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.Form1.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.Properties.Resources.resources
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.csproj.GenerateResource.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.csproj.CoreCompileInputs.cache
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.exe
+C:\Users\Jecky\Desktop\RPL Jeki\C#\Form\Project\Sukabumi\obj\Debug\Sukabumi.pdb
+D:\Form\Karcis\Sukabumi\bin\Debug\Sukabumi.exe.config
+D:\Form\Karcis\Sukabumi\bin\Debug\Sukabumi.exe
+D:\Form\Karcis\Sukabumi\bin\Debug\Sukabumi.pdb
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.csproj.AssemblyReference.cache
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.Form1.resources
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.Properties.Resources.resources
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.csproj.GenerateResource.cache
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.csproj.CoreCompileInputs.cache
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.exe
+D:\Form\Karcis\Sukabumi\obj\Debug\Sukabumi.pdb
